@@ -7,6 +7,17 @@ These pages give a quick intro on how to use the tables contained here with CMOR
 
 In an attempt to make these tables usable for a range of projects they are generic, i.e. not explicitly tied to a particular project, with the intention that multiple projects can make use of these tables to support comparability. Note that this is a somewhat experimental approach and there may be issues we have not clearly developed processes or policies for.
 
+## A note on using the mip-cmor-tables with CMOR v3.7.x
+
+There are two changes being introduced to the structure of the MIP tables that will aid validation of their structure longer term, which CMOR v3.7.x cannot cope with. These are;
+ 1. The `dimensions` for each variable are expressed as a list of strings rather than a single space separated string (e.g. the dimensions for `tas` are now `["longitude", "latitude", "time", "height2m"]` rather than `"longitude latitude time height2m"`.
+ 1. The `modeling_realm` entry for each variable is also a list rather than a space separated string.
+
+In order to use the MIP tables with CMOR v3.7 these fields need to be restructured. [This Jupyter Notebook](..blob/main/src/Use%20of%20tables%20with%20CMOR%203.7.3.ipynb) runs through that process, writing out a revised version to a `Tables_3.7.3` directory when run. To avoid excessive maintenance cost and confusion in the longer term these tables are not retained within this repository, but need to be generated independently.
+
+Once the developments needed to ensure CMOR can handle these tables as they are (expected in v3.8.0) the need to rewrite the tables will be removed.
+
+
 ## Quick start guide for CMIP6Plus
 
 The first project to make use of these tables is CMIP6Plus, a follow on to the CMIP6 project. One thing to be aware of when preparing data for CMIP6Plus is that the assignment of variables to MIP tables has been changed -- this was performed by looking at the modelling realm, frequency / temporal sampling as well as spatial shape of the variables and automatically assigning them to a new table.  A mapping between CMIP6 variables and those in these tables can be found in [this Jupyter notebook](../blob/main/src/Mapping%20between%20CMIP6%20and%20CMIP6Plus%20MIP%20tables.ipynb).
