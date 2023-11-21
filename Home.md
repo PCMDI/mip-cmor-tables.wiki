@@ -14,7 +14,7 @@ The first project to make use of these tables is CMIP6Plus, a follow on to the C
 The `CMIP6Plus_CV.json` is automatically generated from the CVs and can be found within the [CMIP6Plus_CVs repository](https://github.com/WCRP-CMIP/CMIP6Plus_CVs/) (under the CVs directory). Changes to the CVs, i.e. for registering models, should be requested through the issue tracker on that repository.
 
 To make use of the tables with CMOR consider the following alongside the [API documentation](https://cmor.llnl.gov/mydoc_cmor3_api/);
-* `inpath` argument to `cmor_setup` call specifies the base directory for tables and CVs
+* `inpath` argument to `cmor_setup` call specifies the base directory for tables and CVs. This should be the location of the MIP tables themselves.
 * JSON input file fields:
   * `_controlled_volcabulary_file` takes the relative path (relative to `inpath`) for the CVs file
   * `_AXIS_ENTRY_FILE` takes the relative path to `MIP_coordinate.json`, e.g. `"../Auxillary_files/MIP_coordinate.json"`
