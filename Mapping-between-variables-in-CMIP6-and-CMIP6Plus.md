@@ -2045,5 +2045,5 @@ In CMIP6 there were a few cases where two versions of the same variable could be
 | fx | sftgif | LPfx | sftgif |  |
 | fx | sftlf | APfx | sftlf |  |
 | fx | zfull | APfx | zfull |  |
-| Amon | sfcWind | Apmon | sfcWind |  |
+| Amon | sfcWind | APmon | sfcWind |  |
 | LImon | sbl | LImon | sbl |  |
