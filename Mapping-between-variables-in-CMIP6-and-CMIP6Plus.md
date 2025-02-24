@@ -2046,4 +2046,4 @@ In CMIP6 there were a few cases where two versions of the same variable could be
 | fx | sftlf | APfx | sftlf |  |
 | fx | zfull | APfx | zfull |  |
 | Amon | sfcWind | APmon | sfcWind |  |
-| LImon | sbl | LImon | sbl |  |
+| LImon | sbl | LImon | sbl | Note change in cell_methods |
