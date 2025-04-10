@@ -2047,3 +2047,4 @@ In CMIP6 there were a few cases where two versions of the same variable could be
 | fx | zfull | APfx | zfull |  |
 | Amon | sfcWind | APmon | sfcWind |  |
 | LImon | sbl | LImon | sbl | Note change in cell_methods |
+| Eday | prra | APday | prra||
